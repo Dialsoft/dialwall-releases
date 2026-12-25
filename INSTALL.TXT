@@ -1,0 +1,82 @@
+DIALWALL  Global Graffiti for The Major BBS v10        Install Guide  v3.0.1
+==========================================================================
+
+A brick wall on your BBS.  Every caller can spray a line on it, and
+everybody reads it.
+
+WHAT YOU NEED
+The Major BBS v10 (default folder C:\BBSV10).  Nothing else is installed: no
+runtimes.  There is no activation code.  Setup adds one entry to Windows
+Settings > Apps, so you can uninstall it there.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALWALL-v3.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.
+4. Start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Upgrading?  Copy C:\BBSV10\DIALWALL.MSG to C:\BBSV10\DIALWALL\OLD.MSG,
+   delete C:\BBSV10\DIALWALL.MCV, and keep your own DIALWALL\DIALWALL.TPL.
+3. Unzip DIALWALL-v3.0.1.zip into C:\BBSV10, keeping the folders.
+4. Upgrading and want to keep your CNF edits?  In C:\BBSV10 run:
+     DIALWALL\DIALMRG DIALWALL\OLD.MSG DIALWALL.MSG DIALWALL.MSG
+5. Start the BBS.
+
+ADD IT TO THE MENU TREE (required)
+In the Menu Tree editor add a module page for "DIALWALL Global Graffiti",
+for example in your Main menu.  The BBS only loads the module while a menu
+page uses it, and WALL works on the whole BBS only while it is loaded.  If
+the module is missing from the offline editor's pick list, add the page with
+Menu Magician while the BBS is running.
+
+COMING FROM GLOBAL GRAFFITI 2.6
+- Install over it in the same folder.  Its module page was called "Global
+  Graffiti": point that page to "DIALWALL Global Graffiti".
+- On its first start the module reads the old wall, DIALWALL.DAT in the BBS
+  folder: sprays with their names, dates and numbers, and who did not want to
+  be asked at logon.  The old file is only read, never changed.
+- Keys, command words and limits you changed in CNF are kept.  Texts, the
+  wall color and the web page have new settings; see the manual.
+
+CHECK IT LOADED
+Look in the Audit Trail for GRAFFITI MODULE LOADED.
+
+SET IT UP
+It works as installed.  To change something, open the page as Sysop and
+press F.  Changes work at once.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALWALL.DLL   the module
+    DIALWALL.MDF   module definition
+    DIALWALL.MSG   options and texts (the BBS builds DIALWALL.MCV from it)
+In C:\BBSV10\DIALWALL (everything else):
+    DIALWALL.TXT   this guide          DIALWALL.RLN  release notes
+    DIALWALL.TPL   template for the optional web page
+    DIALMRG.EXE    keeps your CNF edits on an upgrade
+    DIALUNIN.EXE   uninstaller (installer version only)
+Created by the module:
+    DIALWALL.DAT   the wall
+    DIALWALU.DAT   what each caller has seen and chosen
+    DIALWALL.CFG   settings saved on the BBS
+    IMPORT26.TXT   note that the 2.6 wall was taken over
+
+BACKUP
+Back up the DIALWALL folder with the BBS shut down.
+
+TESTING
+Every build walks a simulated BBS through every screen, in ANSI, plain text
+and RIP, and through thousands of random entries.  It has not run on a real
+board yet.
+
+SOURCES
+MBBS v10 Server Developer's Guide and module SDK; GSBL Windows Programmer's
+Guide; RIPscrip 1.54 (TeleGrafix).
+
+CREDITS
+Richard Iglar wrote Global Graffiti 1.0 to 2.6 for DialSoft, 1995 to 2000.
+Version 3 by Marc (Dialsoft) and Claude (Anthropic AI).

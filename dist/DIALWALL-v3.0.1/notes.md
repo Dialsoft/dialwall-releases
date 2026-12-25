@@ -1,0 +1,31 @@
+
+> The wall callers have sprayed on since 1995, rebuilt for The Major BBS v10. No activation code any more.
+
+For callers
+- Pick one of **eight cans of paint** for each spray, or let the wall surprise you.
+- Sprays can be up to 120 characters long (140 if the sysop allows it) and go on over several rows of bricks.
+- **RIP callers get a drawn wall**, with buttons to click. Callers without ANSI get the wall in plain text.
+- Scrub off your own last spray.
+- `WALL` works from anywhere on the BBS, as before: `WALL NEW`, `WALL ALL`, `WALL READ 12`, `WALL SPRAY your text`. Afterward you are back where you were.
+- Every refusal says why, and what you can do instead.
+
+For the sysop
+- **Two settings pages on the BBS** (choice F). Changes work at once.
+- See who sprayed what and delete right there. Look after the wall with a key of its own.
+- Eight wall colors; the paints are fitted so they stay readable. New at logon: ask, tell, show, or nothing.
+- New limits: longest spray, days a spray stays, and how strict the bad language check is.
+- **Takes over your 2.6 wall** on the first start: sprays, names, dates, numbers, and who did not want to be asked at logon. The old file is not changed.
+- The optional web page has a new template, and names are never on it. It is off until you turn it on.
+- Text variables for your menus: `WALLCMD`, `WALLCNT`, `WALLNEW` and `WALLLAST`.
+
+Fixed since 2.6
+- A spray with a percent sign in it could stop the BBS.
+- Cleaning the wall also erased what every caller had chosen.
+- Sprays marked for deletion could stay on the wall.
+- Numbers ended at 9999.
+- Callers' text went into the web page unprotected, so it could hold HTML and scripts.
+- The wall was copied to a `dial.log` file at every start.
+
+Good to know
+- The page has a new name in the Menu Tree: point your old Global Graffiti page to **DIALWALL Global Graffiti**.
+- Tested on a simulated BBS, in ANSI, plain text and RIP. It has not run on a real board yet.
