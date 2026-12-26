@@ -8,6 +8,20 @@
 Newest first. Each `## vX.Y.Z` section becomes a GitHub release (zip + Setup.exe)
 and is shipped inside the package as DIALWALL\DIALWALL.RLN.
 
+## v3.0.2 (2026-12-26) NEXT and BACK no longer lock the settings pages
+
+> Turning from one settings page to the next no longer locks up the line
+
+Fixed
+- Choosing **NEXT** or **BACK** in the Exit field of a settings page locked up
+  the Sysop's line until it was hung up. 3.0.1 has this
+  fault. The page now closes the way SAVE does, is saved, and the other page
+  opens.
+- If the line drops while a settings page is open, nothing on that page is
+  saved. Before, a page that was only half filled in could be.
+
+Nothing else has changed. Your settings and data stay as they are.
+
 ## v3.0.1 (2026-12-25) Global Graffiti is back, for MBBS v10
 
 > The wall callers have sprayed on since 1995, rebuilt for The Major BBS v10. No activation code any more.

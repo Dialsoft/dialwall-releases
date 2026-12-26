@@ -1,4 +1,4 @@
-DIALWALL  Global Graffiti for The Major BBS v10        Install Guide  v3.0.1
+DIALWALL  Global Graffiti for The Major BBS v10        Install Guide  v3.0.2
 ==========================================================================
 
 A brick wall on your BBS.  Every caller can spray a line on it, and
@@ -11,7 +11,7 @@ Settings > Apps, so you can uninstall it there.
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALWALL-v3.0.1-Setup.exe.
+2. Double-click DIALWALL-v3.0.2-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.
@@ -21,7 +21,7 @@ OPTION B: ZIP
 1. Shut the BBS down completely.
 2. Upgrading?  Copy C:\BBSV10\DIALWALL.MSG to C:\BBSV10\DIALWALL\OLD.MSG,
    delete C:\BBSV10\DIALWALL.MCV, and keep your own DIALWALL\DIALWALL.TPL.
-3. Unzip DIALWALL-v3.0.1.zip into C:\BBSV10, keeping the folders.
+3. Unzip DIALWALL-v3.0.2.zip into C:\BBSV10, keeping the folders.
 4. Upgrading and want to keep your CNF edits?  In C:\BBSV10 run:
      DIALWALL\DIALMRG DIALWALL\OLD.MSG DIALWALL.MSG DIALWALL.MSG
 5. Start the BBS.
