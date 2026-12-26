@@ -1,14 +1,14 @@
 {
   "name": "DIALWALL",
   "description": "Global Graffiti: a brick wall every caller can spray a line on",
-  "version": "3.0.2",
-  "tag": "DIALWALL-v3.0.2",
+  "version": "3.0.3",
+  "tag": "DIALWALL-v3.0.3",
   "published": "2026-12-26",
-  "setup": "https://github.com/Dialsoft/dialwall-releases/releases/download/DIALWALL-v3.0.2/DIALWALL-v3.0.2-Setup.exe",
-  "setup_size": 357424,
-  "zip": "https://github.com/Dialsoft/dialwall-releases/releases/download/DIALWALL-v3.0.2/DIALWALL-v3.0.2.zip",
-  "zip_size": 88835,
-  "release": "https://github.com/Dialsoft/dialwall-releases/releases/tag/DIALWALL-v3.0.2",
+  "setup": "https://github.com/Dialsoft/dialwall-releases/releases/download/DIALWALL-v3.0.3/DIALWALL-v3.0.3-Setup.exe",
+  "setup_size": 358025,
+  "zip": "https://github.com/Dialsoft/dialwall-releases/releases/download/DIALWALL-v3.0.3/DIALWALL-v3.0.3.zip",
+  "zip_size": 89300,
+  "release": "https://github.com/Dialsoft/dialwall-releases/releases/tag/DIALWALL-v3.0.3",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialwall-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialwall-releases/main/INSTALL.TXT"
 }
